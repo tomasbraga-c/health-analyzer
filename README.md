@@ -86,6 +86,6 @@ jupyter notebook
 
 Desenvolvido por **Tomás Braga** — estudante de Engenharia de Software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-tomasbraga-c-black?logo=github)](https://github.com/tomasbraga-c)
+[![GitHub](https://img.shields.io/badge/GitHub-[tomasbraga-c]-black?logo=github)](https://github.com/tomasbraga-c)
 
 
