@@ -62,22 +62,7 @@ jupyter notebook
 
 ## 📁 Estrutura do projeto
 
-health-analyzer/
-│
-├── data/
-│   └── habitos.csv        # Base de dados com 30 dias de hábitos
-│
-├── outputs/
-│   ├── sono.png
-│   ├── humor.png
-│   ├── agua.png
-│   ├── passos.png
-│   └── correlograma.png
-│
-├── notebooks/
-│   └── analise.ipynb      # Notebook principal com toda a análise
-│
-└── README.md
+<img width="525" height="336" alt="image" src="https://github.com/user-attachments/assets/ed64d0bb-0d9e-4a4a-bbc5-3cc453a7faa8" />
 
 ---
 
@@ -101,6 +86,6 @@ health-analyzer/
 
 Desenvolvido por **Tomás Braga** — estudante de Engenharia de Software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-[SEU_USUARIO]-black?logo=github)](https://github.com/tomasbraga-c)
+[![GitHub](https://img.shields.io/badge/GitHub-[tomasbraga-c]-black?logo=github)](https://github.com/tomasbraga-c)
 
 
